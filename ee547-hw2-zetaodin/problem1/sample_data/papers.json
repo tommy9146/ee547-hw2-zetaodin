@@ -1,0 +1,221 @@
+[
+  {
+    "arxiv_id": "http://arxiv.org/abs/1909.03550v1",
+    "title": "Lecture Notes: Optimization for Machine Learning",
+    "authors": [
+      "Elad Hazan"
+    ],
+    "abstract": "Lecture notes on optimization for machine learning, derived from a course at\nPrinceton University and tutorials given in MLSS, Buenos Aires, as well as\nSimons Foundation, Berkeley.",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "published": "2019-09-08T21:49:42Z",
+    "updated": "2019-09-08T21:49:42Z",
+    "abstract_stats": {
+      "total_words": 27,
+      "unique_words": 26,
+      "total_sentences": 1,
+      "avg_words_per_sentence": 27.0,
+      "avg_word_length": 5.518518518518518
+    }
+  },
+  {
+    "arxiv_id": "http://arxiv.org/abs/1811.04422v1",
+    "title": "An Optimal Control View of Adversarial Machine Learning",
+    "authors": [
+      "Xiaojin Zhu"
+    ],
+    "abstract": "I describe an optimal control view of adversarial machine learning, where the\ndynamical system is the machine learner, the input are adversarial actions, and\nthe control costs are defined by the adversary's goals to do harm and be hard\nto detect. This view encompasses many types of adversarial machine learning,\nincluding test-item attacks, training-data poisoning, and adversarial reward\nshaping. The view encourages adversarial machine learning researcher to utilize\nadvances in control theory and reinforcement learning.",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "published": "2018-11-11T14:28:34Z",
+    "updated": "2018-11-11T14:28:34Z",
+    "abstract_stats": {
+      "total_words": 76,
+      "unique_words": 50,
+      "total_sentences": 3,
+      "avg_words_per_sentence": 25.333333333333332,
+      "avg_word_length": 5.7894736842105265
+    }
+  },
+  {
+    "arxiv_id": "http://arxiv.org/abs/1707.04849v1",
+    "title": "Minimax deviation strategies for machine learning and recognition with\n  short learning samples",
+    "authors": [
+      "Michail Schlesinger",
+      "Evgeniy Vodolazskiy"
+    ],
+    "abstract": "The article is devoted to the problem of small learning samples in machine\nlearning. The flaws of maximum likelihood learning and minimax learning are\nlooked into and the concept of minimax deviation learning is introduced that is\nfree of those flaws.",
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2017-07-16T09:15:08Z",
+    "updated": "2017-07-16T09:15:08Z",
+    "abstract_stats": {
+      "total_words": 41,
+      "unique_words": 26,
+      "total_sentences": 2,
+      "avg_words_per_sentence": 20.5,
+      "avg_word_length": 5.097560975609756
+    }
+  },
+  {
+    "arxiv_id": "http://arxiv.org/abs/1909.09246v1",
+    "title": "Machine Learning for Clinical Predictive Analytics",
+    "authors": [
+      "Wei-Hung Weng"
+    ],
+    "abstract": "In this chapter, we provide a brief overview of applying machine learning\ntechniques for clinical prediction tasks. We begin with a quick introduction to\nthe concepts of machine learning and outline some of the most common machine\nlearning algorithms. Next, we demonstrate how to apply the algorithms with\nappropriate toolkits to conduct machine learning experiments for clinical\nprediction tasks. The objectives of this chapter are to (1) understand the\nbasics of machine learning techniques and the reasons behind why they are\nuseful for solving clinical prediction problems, (2) understand the intuition\nbehind some machine learning models, including regression, decision trees, and\nsupport vector machines, and (3) understand how to apply these models to\nclinical prediction problems using publicly available datasets via case\nstudies.",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "published": "2019-09-19T22:02:00Z",
+    "updated": "2019-09-19T22:02:00Z",
+    "abstract_stats": {
+      "total_words": 123,
+      "unique_words": 69,
+      "total_sentences": 4,
+      "avg_words_per_sentence": 30.75,
+      "avg_word_length": 5.691056910569106
+    }
+  },
+  {
+    "arxiv_id": "http://arxiv.org/abs/2301.09753v1",
+    "title": "Towards Modular Machine Learning Solution Development: Benefits and\n  Trade-offs",
+    "authors": [
+      "Samiyuru Menik",
+      "Lakshmish Ramaswamy"
+    ],
+    "abstract": "Machine learning technologies have demonstrated immense capabilities in\nvarious domains. They play a key role in the success of modern businesses.\nHowever, adoption of machine learning technologies has a lot of untouched\npotential. Cost of developing custom machine learning solutions that solve\nunique business problems is a major inhibitor to far-reaching adoption of\nmachine learning technologies. We recognize that the monolithic nature\nprevalent in today's machine learning applications stands in the way of\nefficient and cost effective customized machine learning solution development.\nIn this work we explore the benefits of modular machine learning solutions and\ndiscuss how modular machine learning solutions can overcome some of the major\nsolution engineering limitations of monolithic machine learning solutions. We\nanalyze the trade-offs between modular and monolithic machine learning\nsolutions through three deep learning problems; one text based and the two\nimage based. Our experimental results show that modular machine learning\nsolutions have a promising potential to reap the solution engineering\nadvantages of modularity while gaining performance and data advantages in a way\nthe monolithic machine learning solutions do not permit.",
+    "categories": [
+      "cs.LG",
+      "cs.SE"
+    ],
+    "published": "2023-01-23T22:54:34Z",
+    "updated": "2023-01-23T22:54:34Z",
+    "abstract_stats": {
+      "total_words": 178,
+      "unique_words": 94,
+      "total_sentences": 8,
+      "avg_words_per_sentence": 22.25,
+      "avg_word_length": 5.98314606741573
+    }
+  },
+  {
+    "arxiv_id": "http://arxiv.org/abs/1805.08355v1",
+    "title": "Opening the black box of deep learning",
+    "authors": [
+      "Dian Lei",
+      "Xiaoxiao Chen",
+      "Jianfei Zhao"
+    ],
+    "abstract": "The great success of deep learning shows that its technology contains\nprofound truth, and understanding its internal mechanism not only has important\nimplications for the development of its technology and effective application in\nvarious fields, but also provides meaningful insights into the understanding of\nhuman brain mechanism. At present, most of the theoretical research on deep\nlearning is based on mathematics. This dissertation proposes that the neural\nnetwork of deep learning is a physical system, examines deep learning from\nthree different perspectives: microscopic, macroscopic, and physical world\nviews, answers multiple theoretical puzzles in deep learning by using physics\nprinciples. For example, from the perspective of quantum mechanics and\nstatistical physics, this dissertation presents the calculation methods for\nconvolution calculation, pooling, normalization, and Restricted Boltzmann\nMachine, as well as the selection of cost functions, explains why deep learning\nmust be deep, what characteristics are learned in deep learning, why\nConvolutional Neural Networks do not have to be trained layer by layer, and the\nlimitations of deep learning, etc., and proposes the theoretical direction and\nbasis for the further development of deep learning now and in the future. The\nbrilliance of physics flashes in deep learning, we try to establish the deep\nlearning technology based on the scientific theory of physics.",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "published": "2018-05-22T02:12:33Z",
+    "updated": "2018-05-22T02:12:33Z",
+    "abstract_stats": {
+      "total_words": 209,
+      "unique_words": 118,
+      "total_sentences": 6,
+      "avg_words_per_sentence": 34.833333333333336,
+      "avg_word_length": 5.751196172248804
+    }
+  },
+  {
+    "arxiv_id": "http://arxiv.org/abs/1806.01756v1",
+    "title": "Concept-Oriented Deep Learning",
+    "authors": [
+      "Daniel T Chang"
+    ],
+    "abstract": "Concepts are the foundation of human deep learning, understanding, and\nknowledge integration and transfer. We propose concept-oriented deep learning\n(CODL) which extends (machine) deep learning with concept representations and\nconceptual understanding capability. CODL addresses some of the major\nlimitations of deep learning: interpretability, transferability, contextual\nadaptation, and requirement for lots of labeled training data. We discuss the\nmajor aspects of CODL including concept graph, concept representations, concept\nexemplars, and concept representation learning systems supporting incremental\nand continual learning.",
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2018-06-05T15:50:30Z",
+    "updated": "2018-06-05T15:50:30Z",
+    "abstract_stats": {
+      "total_words": 78,
+      "unique_words": 49,
+      "total_sentences": 4,
+      "avg_words_per_sentence": 19.5,
+      "avg_word_length": 6.897435897435898
+    }
+  },
+  {
+    "arxiv_id": "http://arxiv.org/abs/1908.02130v1",
+    "title": "Deep learning research landscape & roadmap in a nutshell: past, present\n  and future -- Towards deep cortical learning",
+    "authors": [
+      "Aras R. Dargazany"
+    ],
+    "abstract": "The past, present and future of deep learning is presented in this work.\nGiven this landscape & roadmap, we predict that deep cortical learning will be\nthe convergence of deep learning & cortical learning which builds an artificial\ncortical column ultimately.",
+    "categories": [
+      "cs.NE",
+      "cs.LG"
+    ],
+    "published": "2019-07-30T16:57:38Z",
+    "updated": "2019-07-30T16:57:38Z",
+    "abstract_stats": {
+      "total_words": 39,
+      "unique_words": 29,
+      "total_sentences": 2,
+      "avg_words_per_sentence": 19.5,
+      "avg_word_length": 5.461538461538462
+    }
+  },
+  {
+    "arxiv_id": "http://arxiv.org/abs/1812.05448v4",
+    "title": "A First Look at Deep Learning Apps on Smartphones",
+    "authors": [
+      "Mengwei Xu",
+      "Jiawei Liu",
+      "Yuanqiang Liu",
+      "Felix Xiaozhu Lin",
+      "Yunxin Liu",
+      "Xuanzhe Liu"
+    ],
+    "abstract": "We are in the dawn of deep learning explosion for smartphones. To bridge the\ngap between research and practice, we present the first empirical study on\n16,500 the most popular Android apps, demystifying how smartphone apps exploit\ndeep learning in the wild. To this end, we build a new static tool that\ndissects apps and analyzes their deep learning functions. Our study answers\nthreefold questions: what are the early adopter apps of deep learning, what do\nthey use deep learning for, and how do their deep learning models look like.\nOur study has strong implications for app developers, smartphone vendors, and\ndeep learning R\\&D. On one hand, our findings paint a promising picture of deep\nlearning for smartphones, showing the prosperity of mobile deep learning\nframeworks as well as the prosperity of apps building their cores atop deep\nlearning. On the other hand, our findings urge optimizations on deep learning\nmodels deployed on smartphones, the protection of these models, and validation\nof research ideas on these models.",
+    "categories": [
+      "cs.LG",
+      "cs.CY"
+    ],
+    "published": "2018-11-08T07:59:23Z",
+    "updated": "2021-01-13T01:29:33Z",
+    "abstract_stats": {
+      "total_words": 169,
+      "unique_words": 90,
+      "total_sentences": 7,
+      "avg_words_per_sentence": 24.142857142857142,
+      "avg_word_length": 4.994082840236686
+    }
+  },
+  {
+    "arxiv_id": "http://arxiv.org/abs/1901.02354v2",
+    "title": "Geometrization of deep networks for the interpretability of deep\n  learning systems",
+    "authors": [
+      "Xiao Dong",
+      "Ling Zhou"
+    ],
+    "abstract": "How to understand deep learning systems remains an open problem. In this\npaper we propose that the answer may lie in the geometrization of deep\nnetworks. Geometrization is a bridge to connect physics, geometry, deep network\nand quantum computation and this may result in a new scheme to reveal the rule\nof the physical world. By comparing the geometry of image matching and deep\nnetworks, we show that geometrization of deep networks can be used to\nunderstand existing deep learning systems and it may also help to solve the\ninterpretability problem of deep learning systems.",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "stat.ML"
+    ],
+    "published": "2019-01-06T14:32:45Z",
+    "updated": "2019-01-13T17:20:05Z",
+    "abstract_stats": {
+      "total_words": 95,
+      "unique_words": 54,
+      "total_sentences": 4,
+      "avg_words_per_sentence": 23.75,
+      "avg_word_length": 4.989473684210527
+    }
+  }
+]

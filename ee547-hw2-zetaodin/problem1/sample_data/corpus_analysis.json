@@ -1,0 +1,329 @@
+{
+  "query": "machine learning | deep learning",
+  "papers_processed": 10,
+  "processing_timestamp": "2025-09-16T01:25:58.241421Z",
+  "corpus_stats": {
+    "total_abstracts": 10,
+    "total_words": 1035,
+    "unique_words_global": 417,
+    "avg_abstract_length": 103.5,
+    "longest_abstract_words": 209,
+    "shortest_abstract_words": 27
+  },
+  "top_50_words": [
+    {
+      "word": "learning",
+      "frequency": 64,
+      "documents": 10
+    },
+    {
+      "word": "the",
+      "frequency": 62,
+      "documents": 9
+    },
+    {
+      "word": "of",
+      "frequency": 51,
+      "documents": 9
+    },
+    {
+      "word": "and",
+      "frequency": 41,
+      "documents": 10
+    },
+    {
+      "word": "deep",
+      "frequency": 38,
+      "documents": 6
+    },
+    {
+      "word": "machine",
+      "frequency": 26,
+      "documents": 7
+    },
+    {
+      "word": "in",
+      "frequency": 21,
+      "documents": 9
+    },
+    {
+      "word": "to",
+      "frequency": 21,
+      "documents": 7
+    },
+    {
+      "word": "we",
+      "frequency": 15,
+      "documents": 7
+    },
+    {
+      "word": "for",
+      "frequency": 13,
+      "documents": 5
+    },
+    {
+      "word": "a",
+      "frequency": 13,
+      "documents": 6
+    },
+    {
+      "word": "this",
+      "frequency": 11,
+      "documents": 7
+    },
+    {
+      "word": "on",
+      "frequency": 10,
+      "documents": 3
+    },
+    {
+      "word": "that",
+      "frequency": 10,
+      "documents": 6
+    },
+    {
+      "word": "is",
+      "frequency": 9,
+      "documents": 6
+    },
+    {
+      "word": "are",
+      "frequency": 9,
+      "documents": 6
+    },
+    {
+      "word": "solutions",
+      "frequency": 7,
+      "documents": 1
+    },
+    {
+      "word": "as",
+      "frequency": 6,
+      "documents": 3
+    },
+    {
+      "word": "concept",
+      "frequency": 6,
+      "documents": 2
+    },
+    {
+      "word": "how",
+      "frequency": 6,
+      "documents": 4
+    },
+    {
+      "word": "models",
+      "frequency": 6,
+      "documents": 2
+    },
+    {
+      "word": "adversarial",
+      "frequency": 5,
+      "documents": 1
+    },
+    {
+      "word": "do",
+      "frequency": 5,
+      "documents": 4
+    },
+    {
+      "word": "be",
+      "frequency": 5,
+      "documents": 4
+    },
+    {
+      "word": "understand",
+      "frequency": 5,
+      "documents": 2
+    },
+    {
+      "word": "our",
+      "frequency": 5,
+      "documents": 2
+    },
+    {
+      "word": "physics",
+      "frequency": 5,
+      "documents": 2
+    },
+    {
+      "word": "apps",
+      "frequency": 5,
+      "documents": 1
+    },
+    {
+      "word": "by",
+      "frequency": 4,
+      "documents": 3
+    },
+    {
+      "word": "clinical",
+      "frequency": 4,
+      "documents": 1
+    },
+    {
+      "word": "prediction",
+      "frequency": 4,
+      "documents": 1
+    },
+    {
+      "word": "some",
+      "frequency": 4,
+      "documents": 3
+    },
+    {
+      "word": "problems",
+      "frequency": 4,
+      "documents": 2
+    },
+    {
+      "word": "major",
+      "frequency": 4,
+      "documents": 2
+    },
+    {
+      "word": "monolithic",
+      "frequency": 4,
+      "documents": 1
+    },
+    {
+      "word": "modular",
+      "frequency": 4,
+      "documents": 1
+    },
+    {
+      "word": "based",
+      "frequency": 4,
+      "documents": 2
+    },
+    {
+      "word": "understanding",
+      "frequency": 4,
+      "documents": 2
+    },
+    {
+      "word": "networks",
+      "frequency": 4,
+      "documents": 2
+    },
+    {
+      "word": "systems",
+      "frequency": 4,
+      "documents": 2
+    },
+    {
+      "word": "from",
+      "frequency": 3,
+      "documents": 2
+    },
+    {
+      "word": "well",
+      "frequency": 3,
+      "documents": 3
+    },
+    {
+      "word": "an",
+      "frequency": 3,
+      "documents": 3
+    },
+    {
+      "word": "control",
+      "frequency": 3,
+      "documents": 1
+    },
+    {
+      "word": "view",
+      "frequency": 3,
+      "documents": 1
+    },
+    {
+      "word": "including",
+      "frequency": 3,
+      "documents": 3
+    },
+    {
+      "word": "problem",
+      "frequency": 3,
+      "documents": 2
+    },
+    {
+      "word": "with",
+      "frequency": 3,
+      "documents": 2
+    },
+    {
+      "word": "most",
+      "frequency": 3,
+      "documents": 3
+    },
+    {
+      "word": "why",
+      "frequency": 3,
+      "documents": 2
+    }
+  ],
+  "technical_terms": {
+    "uppercase_terms": [
+      "The",
+      "We",
+      "In",
+      "Our",
+      "CODL",
+      "This",
+      "Machine",
+      "To",
+      "On",
+      "Lecture",
+      "Princeton",
+      "University",
+      "MLSS",
+      "Buenos",
+      "Aires",
+      "Simons",
+      "Foundation",
+      "Berkeley",
+      "I",
+      "Next",
+      "They",
+      "However",
+      "Cost",
+      "At",
+      "For",
+      "Restricted",
+      "Boltzmann",
+      "Convolutional",
+      "Neural",
+      "Networks",
+      "Concepts",
+      "Given",
+      "Android",
+      "R",
+      "D",
+      "How",
+      "Geometrization",
+      "By"
+    ],
+    "numeric_terms": [
+      "1",
+      "2",
+      "3",
+      "16",
+      "500"
+    ],
+    "hyphenated_terms": [
+      "test-item",
+      "training-data",
+      "far-reaching",
+      "trade-offs",
+      "concept-oriented"
+    ]
+  },
+  "category_distribution": {
+    "cs.LG": 9,
+    "stat.ML": 5,
+    "cs.AI": 2,
+    "cs.CY": 1,
+    "cs.NE": 1,
+    "cs.SE": 1
+  }
+}
